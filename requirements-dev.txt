@@ -1,0 +1,4 @@
+# Solo para desarrollo: tests y compilar el .exe (no los necesita la app)
+-r requirements.txt
+scikit-image==0.26.0
+pyinstaller==6.22.3

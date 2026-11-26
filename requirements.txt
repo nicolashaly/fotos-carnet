@@ -1,0 +1,14 @@
+# Dependencias de la aplicacion, con las versiones probadas (fijas: asi el otro
+# PC y el .exe usan exactamente lo mismo). Para actualizar: cambiar la version,
+# correr los tests (tests/test_core.py) y probar la app antes de compilar.
+pillow==12.3.0
+pillow-heif==1.8.0
+customtkinter==6.0.0
+tkinterdnd2==0.6.3
+opencv-python-headless==4.14.0.94
+numpy==2.5.3
+
+# Remocion de fondo (trae onnxruntime y pymatting, que tambien se fijan)
+rembg[cpu]==2.0.85
+onnxruntime==1.30.0
+pymatting==1.1.16

@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.jpg
+*.jpeg
+*.png
+!assets/**
+build/
+dist/
+*.spec
+errores.log
+modelos/
+cache/
