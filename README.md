@@ -6,6 +6,8 @@ La app detecta el rostro, endereza la cabeza, encuadra según la norma de cada f
 
 **Hecha en:** Python, OpenCV, Pillow, NumPy y CustomTkinter, con pruebas automáticas y una versión portable (.exe) para Windows.
 
+> Este repositorio es una copia pública del proyecto, para mostrar el código. El desarrollo sigue en un repositorio privado.
+
 ## Funciones
 
 - **Encuadre automático** según la norma de cada formato: alto de la cabeza, espacio sobre el pelo y cara centrada. En los formatos que exigen una medida oficial en mm, la app muestra la medida en vivo.
